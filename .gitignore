@@ -1,0 +1,51 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.cache
+*.ipch
+*.opendb
+*.tmp
+*.pch
+*.exp
+*.lib
+*.rsp
+*.iobj
+*.ipdb
+*.aps
+*.ncb
+*.sdf
+*.db
+
+# Executables
+*.exe
+*.dll
+*.com
+*.out
+*.app
+
+# Generated data
+frequency.dat
+
+# VS Code workspace settings (optional)
+.vscode/
+
+# Other OS/editor cruft
+.DS_Store
+Thumbs.db
